@@ -127,7 +127,12 @@ function Login() {
               <button type="submit" className="btn btn-primary w-100 mb-3">
                 <i className="fa fa-sign-in" aria-hidden="true"></i> Connexion
               </button>
-              <a href="#">New? Register Here</a>
+              <a 
+                href="#" 
+                className="d-block text-center text-decoration-none text-primary fw-bold"
+              >
+                New? Register Here
+              </a>
             </form>
           </div>
         </div>

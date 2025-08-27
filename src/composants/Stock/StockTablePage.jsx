@@ -2,7 +2,7 @@
 
 import React from "react";
 import { useOutletContext } from "react-router-dom";
-import Table from "../Table/Table";
+// import Table from "../Table/Table";
 import ModalAchat from "./ModalAchat";
 import { useState } from "react";
 
@@ -66,7 +66,7 @@ function StockTablePage() {
                   En stock: <span className="font-medium">{produit.quantite_stock} unités</span>
                 </p>
                 <p className="text-2xl font-bold text-gray-800 mb-4">
-                  {produit.prix.toLocaleString()} FCFA
+                  {produit.prix.toLocaleString()} Ariary
                 </p>
                 <div className="flex items-center justify-between">
                   <div className="flex items-center">

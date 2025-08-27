@@ -11,12 +11,14 @@ import Client from './composants/Client/Client.jsx';
 import Vente from './composants/Vente/Vente.jsx';
 import StockTablePage from './composants/Stock/StockTablePage.jsx';
 import ListeAchat from './composants/Stock/ListeAchat.jsx';
+import Accueil from './pages/Accueil.jsx';
 
 const AppRoutes = () => {
   return (
     <Routes>
       {/* Route publique : Login */}
-      <Route path='/' element={<Login />} />
+      <Route path='/' element={<Accueil/>} />
+      <Route path='/login' element={<Login />} />
 
       {/* Route protégée : tout ce qui est sous /home */}
       <Route path="/home" element={<PrivateRoute />}>
@@ -30,8 +32,8 @@ const AppRoutes = () => {
         <Route path="produit" element={<Produit />} />
         <Route path="animal" element={<Animal />} />
         <Route path="stock" element={<Stock />}>
-        <Route index element={<StockTablePage />} />
-        <Route path="liste" element={<ListeAchat />} />
+          <Route index element={<StockTablePage />} />
+          <Route path="liste" element={<ListeAchat />} />
         </Route>
         <Route path="client" element={<Client />} />
         <Route path="vente" element={<Vente />} />

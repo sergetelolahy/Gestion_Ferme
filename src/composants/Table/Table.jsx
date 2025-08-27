@@ -100,14 +100,23 @@ function Table({ headers, data, affiche, total, afficheSup, type, panier, setPan
             </td>
           ))}
           {type === "stock" ? (
-            <td class="text-center">
-              <button
-                class="btn btn-success btn-sm"
-                onClick={() => faireAchat(item.id)}
-              >
-                <i class="bi bi-cart"></i> Achat
-              </button>
-            </td>
+          <td className="text-center">
+            <button
+              className="btn btn-success btn-sm"
+              onClick={() => faireAchat(item.id)}
+            >
+              <i className="bi bi-cart"></i> Achat
+            </button>
+          </td>
+          ) : type === "vente" ? (
+          <td className="text-center">
+           <button
+              className="btn btn-secondary btn-sm"
+              onClick={() => afficheSup(item.id)} // Tu peux renommer la fonction en handleAnnuler si tu veux
+            >
+              <i className="bi bi-x-circle"></i> Annuler
+            </button>
+          </td> 
           ) : (
             <td class="text-center">
               <div class="d-inline-flex gap-2">
